@@ -1,0 +1,17 @@
+# Build outputs
+out/
+build/
+Copy_Me/build/
+Copy_Me/FileDir/
+
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# Binaries
+*.exe
+*.obj
+*.o
+*.pdb

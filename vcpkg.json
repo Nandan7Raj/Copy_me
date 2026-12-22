@@ -1,0 +1,8 @@
+{
+  "name": "copyme",
+  "version-string": "0.1.0",
+  "dependencies": [
+    "boost-program-options"
+  ],
+  "builtin-baseline": "0e76439d21ed46792307e94b5b1b4c9890f5dae0"
+}
